@@ -1,0 +1,35 @@
+n= 3  Jordan PASS  integer similarity PASS  corner basis  5 PASS
+n= 4  Jordan PASS  integer similarity PASS  corner basis  7 PASS
+n= 5  Jordan PASS  integer similarity PASS  corner basis  9 PASS
+n= 6  Jordan PASS  integer similarity PASS  corner basis 11 PASS
+n= 7  Jordan PASS  integer similarity PASS  corner basis 13 PASS
+n= 8  Jordan PASS  integer similarity PASS  corner basis 15 PASS
+n= 9  Jordan PASS  integer similarity PASS  corner basis 17 PASS
+n=10  Jordan PASS  integer similarity PASS  corner basis 19 PASS
+n=11  Jordan PASS  integer similarity PASS  corner basis 21 PASS
+n=12  Jordan PASS  integer similarity PASS  corner basis 23 PASS
+n=13  Jordan PASS  integer similarity PASS  corner basis 25 PASS
+n=14  Jordan PASS  integer similarity PASS  corner basis 27 PASS
+n=15  Jordan PASS  integer similarity PASS  corner basis 29 PASS
+n=16  Jordan PASS  integer similarity PASS  corner basis 31 PASS
+n=17  Jordan PASS  integer similarity PASS  corner basis 33 PASS
+n=18  Jordan PASS  integer similarity PASS  corner basis 35 PASS
+n=19  Jordan PASS  integer similarity PASS  corner basis 37 PASS
+n=20  Jordan PASS  integer similarity PASS  corner basis 39 PASS
+n=21  Jordan PASS  integer similarity PASS  corner basis 41 PASS
+n=22  Jordan PASS  integer similarity PASS  corner basis 43 PASS
+n=23  Jordan PASS  integer similarity PASS  corner basis 45 PASS
+n=24  Jordan PASS  integer similarity PASS  corner basis 47 PASS
+n=25  Jordan PASS  integer similarity PASS  corner basis 49 PASS
+n=26  Jordan PASS  integer similarity PASS  corner basis 51 PASS
+n=27  Jordan PASS  integer similarity PASS  corner basis 53 PASS
+n=28  Jordan PASS  integer similarity PASS  corner basis 55 PASS
+n=29  Jordan PASS  integer similarity PASS  corner basis 57 PASS
+n=30  Jordan PASS  integer similarity PASS  corner basis 59 PASS
+n=31  Jordan PASS  integer similarity PASS  corner basis 61 PASS
+n=32  Jordan PASS  integer similarity PASS  corner basis 63 PASS
+Part 2: first band +, second band -, positive products, T*1=0, T*w=1
+Part 2 corollary: shifted band entries are integers in [1,41]
+Part 3: both bands +, positive products, inverse, similarity, corner entries
+Part 3: corner identities and eliminations on 1020 basis elements
+All 30 sizes passed with exact arithmetic.

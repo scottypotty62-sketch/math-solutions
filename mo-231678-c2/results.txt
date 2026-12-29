@@ -1,0 +1,4 @@
+PASS  25 parameter pairs (N = 1..5, m = 0..4), identity mixing and step endpoints
+PASS  9 identity-order corner cases, checked on every basis vector
+PASS  16 printed-order eigenvector identities, plus 80 coordinate-order comparisons
+PASS  fixed-G example at mu = 1 on all 4 basis vectors

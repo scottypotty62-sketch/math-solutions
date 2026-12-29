@@ -1,0 +1,9 @@
+n=0  forests=  1  nonforests=  0  PASS
+n=1  forests=  1  nonforests=  0  PASS
+n=2  forests=  2  nonforests=  0  PASS
+n=3  forests=  7  nonforests=  1  PASS
+n=4  forests= 38  nonforests= 26  PASS
+n=5  forests=291  nonforests=733  PASS
+PASS  340 forests, two sample weightings per forest
+PASS  760 nonforests, one Jordan chain construction per graph
+Exact finite checks only. See README.md for the general argument.
